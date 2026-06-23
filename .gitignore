@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local archives / packaged exports
+*.rar
+*.zip
+*.7z
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime outputs
+logs/
+*.log

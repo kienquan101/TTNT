@@ -1,0 +1,11 @@
+mediapipe
+opencv-python
+numpy
+mysql-connector-python
+python-dotenv
+scikit-learn
+joblib
+pyttsx3
+pandas
+pillow
+streamlit
